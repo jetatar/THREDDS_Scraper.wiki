@@ -1,3 +1,5 @@
+# Paper Outline
+
 [Scott Sellers' (NSF) Planned paper outline based on this work](https://github.com/jetatar/Docs/blob/master/paper_outline_ssellars_forTom.docx)
 
 # Documentation and Instructions
